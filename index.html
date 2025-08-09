@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task - Images Gallery</title>
+  <style>
+    :root{
+      --max-width:1100px;
+      --gap:18px;
+      --bg:#f8f9fb;
+      --card:#ffffff;
+      --accent:#6b5ce7;
+      --text:#111;
+    }
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--text);
+      display:flex;
+      min-height:100vh;
+      align-items:flex-start;
+      justify-content:center;
+      padding:36px 16px;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+    header{
+      margin:0 0 18px 0;
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+    header h1{
+      margin:0;
+      font-size:24px;
+      letter-spacing:0.2px;
+    }
+    header p{ margin:0; color:#555; font-size:14px; }
+
+    .grid{
+      display:grid;
+      gap:var(--gap);
+      grid-template-columns: repeat(1, 1fr);
+    }
+
+    /* responsive columns */
+    @media (min-width:560px){ .grid{ grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width:960px){ .grid{ grid-template-columns: repeat(3, 1fr); } }
+
+    .card{
+      background:var(--card);
+      border-radius:10px;
+      padding:12px;
+      box-shadow: 0 6px 18px rgba(20,20,40,0.06);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+    .card img{
+      max-width:100%;
+      height:auto;
+      border-radius:6px;
+      display:block;
+    }
+    .caption{
+      margin-top:10px;
+      font-size:13px;
+      color:#333;
+      text-align:center;
+    }
+
+    footer{
+      margin-top:20px;
+      color:#666;
+      font-size:13px;
+      text-align:center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Task — Image Gallery</h1>
+        <p>Showing 5 images. Replace filenames if needed.</p>
+      </div>
+    </header>
+
+    <main class="grid">
+      <div class="card">
+        <img src="1.png" alt="Image 1">
+        <div class="caption">Image 1</div>
+      </div>
+
+      <div class="card">
+        <img src="2.png" alt="Image 2">
+        <div class="caption">Image 2</div>
+      </div>
+
+      <div class="card">
+        <img src="3.png" alt="Image 3">
+        <div class="caption">Image 3</div>
+      </div>
+
+      <div class="card">
+        <img src="4.png" alt="Image 4">
+        <div class="caption">Image 4</div>
+      </div>
+
+      <div class="card">
+        <img src="5.png" alt="Image 5">
+        <div class="caption">Image 5</div>
+      </div>
+    </main>
+
+    <footer>
+      If images do not appear, confirm the filenames match and they're in the repo root.
+    </footer>
+  </div>
+</body>
+</html>
